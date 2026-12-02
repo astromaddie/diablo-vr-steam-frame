@@ -1,20 +1,15 @@
 ## Steam Frame
 
-This fork's Frame port is on [`steam-frame-support`](https://github.com/astromaddie/diablo-vr-steam-frame/tree/steam-frame-support).
-It builds a native Linux ARM64 game, keeps the D3D11 renderer through dxvk-native,
-and adds a Vulkan OpenXR binding, Frame controls and Steam packaging.
+This is my older Steam Frame fork of [tomahawk2811's Diablo VR](https://github.com/tomahawk2811/diablo-vr),
+which is a VR mode for [DevilutionX](https://github.com/diasurgical/devilutionX). I've moved on to
+[astromaddie/diablo-vr](https://github.com/astromaddie/diablo-vr), which has the newer DevilutionX base,
+the in-game VR Settings, haptics and the rest of the Frame work. Use that one. Its README has the
+build and install steps.
 
-Follow the [Frame build and installation guide](https://github.com/astromaddie/diablo-vr-steam-frame/blob/steam-frame-support/docs/vr/steam-frame.md)
-for this branch. You need your own `DIABDAT.MPQ`.
-
-```sh
-git clone --recurse-submodules --branch steam-frame-support https://github.com/astromaddie/diablo-vr-steam-frame.git
-cd diablo-vr-steam-frame
-```
-
-There's also a [standalone Diablo VR fork](https://github.com/astromaddie/diablo-vr/blob/steam-frame/README.md)
-with the newer DevilutionX base and VR interface work. It has its own build instructions;
-keep each fork's source and instructions together.
+The Frame port here is on the [`steam-frame-support`](https://github.com/astromaddie/diablo-vr-steam-frame/tree/steam-frame-support)
+branch and I'm not updating it. It's a native Linux ARM64 build that keeps the D3D11 renderer on Vulkan
+through dxvk-native and presents through SteamVR's OpenXR. You need your own `DIABDAT.MPQ`; no game data
+is included. The license is the Sustainable Use License, see [LICENSE.md](LICENSE.md).
 
 The original Windows VR README for `main` follows.
 
